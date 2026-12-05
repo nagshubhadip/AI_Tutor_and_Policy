@@ -2,10 +2,11 @@
 
 Does a school-policy instruction steer an LLM tutor equally in English and Hindi? A small pilot with two open models (Qwen2.5-7B-Instruct, Llama-3.1-8B-Instruct), judged by an LLM.
 
-**Report:** [REPORT.pdf](REPORT.pdf)
+**Report:** [REPORT.pdf](REPORT.pdf) | **Short paper:** [paper/paper.pdf](paper/paper.pdf)
 
 ## Layout
 
+- `paper/` 4-page short paper (PDF)
 - `pilot/` hand-written scenarios, code, replies and results
 - `suraksha_tutor/` experiment on [SurakshaEval](https://huggingface.co/datasets/SurakshaAI/SurakshaEval) (code and aggregate results)
 
