@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+suraksha_tutor/data/pairs.jsonl
+suraksha_tutor/outputs/*/*/responses.jsonl
+suraksha_tutor/outputs/*/*/judged.jsonl
+suraksha_tutor/outputs/*/*/labels.csv
